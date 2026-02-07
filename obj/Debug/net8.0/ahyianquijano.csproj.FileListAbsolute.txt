@@ -1,0 +1,14 @@
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\bin\Debug\net8.0\ahyianquijano.exe
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\bin\Debug\net8.0\ahyianquijano.deps.json
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\bin\Debug\net8.0\ahyianquijano.runtimeconfig.json
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\bin\Debug\net8.0\ahyianquijano.dll
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\bin\Debug\net8.0\ahyianquijano.pdb
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ahyianquijano.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ahyianquijano.AssemblyInfoInputs.cache
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ahyianquijano.AssemblyInfo.cs
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ahyianquijano.csproj.CoreCompileInputs.cache
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ahyianquijano.dll
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\refint\ahyianquijano.dll
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ahyianquijano.pdb
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ahyianquijano.genruntimeconfig.cache
+C:\Users\quijano.415702\source\repos\ahyianquijano\ahyianquijano\obj\Debug\net8.0\ref\ahyianquijano.dll
